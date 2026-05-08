@@ -1,0 +1,29 @@
+site_name: Perspicium API
+site_description: Documentation for Perspicium Public API v0
+site_url: https://docs.perspicium.com/
+repo_url: https://github.com/perspicium/api-docs
+repo_name: perspicium/api-docs
+
+theme:
+  name: readthedocs
+  highlightjs: true
+
+nav:
+  - Overview: index.md
+  - Quickstart: quickstart.md
+  - Authentication: authentication.md
+  - Reference:
+      - Endpoints: reference/endpoints.md
+  - Guides:
+      - Errors and Rate Limits: guides/errors-rate-limits.md
+      - Language Examples: guides/language-examples.md
+      - Workflows: guides/workflows.md
+  - OpenAPI: openapi.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - fenced_code
+
+copyright: Copyright &copy; Perspicium

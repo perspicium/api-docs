@@ -1,0 +1,11 @@
+site/
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv
+venv/
+.env
+.python-version
+.ipynb_checkpoints
+*~
+*.swp
